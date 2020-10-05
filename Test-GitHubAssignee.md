@@ -2,6 +2,7 @@
 # Test-GitHubAssignee
 
 ## SYNOPSIS
+Checks if a user has permission to be assigned to an issue in this repository.
 
 ## SYNTAX
 

@@ -2,6 +2,7 @@
 # Remove-GitHubIssueLabel
 
 ## SYNOPSIS
+Deletes a label from an issue in the given GitHub repository.
 
 ## SYNTAX
 

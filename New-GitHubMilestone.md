@@ -2,6 +2,7 @@
 # New-GitHubMilestone
 
 ## SYNOPSIS
+Creates a new GitHub milestone for the given repository.
 
 ## SYNTAX
 
@@ -18,7 +19,7 @@ New-GitHubMilestone -Uri <String> -Title <String> [-State <String>] [-Descriptio
 ```
 
 ## DESCRIPTION
-Creates a new GitHub milestone for the given repository
+Creates a new GitHub milestone for the given repository.
 
 The Git repo for this module can be found here: http://aka.ms/PowerShellForGitHub
 

@@ -2,6 +2,7 @@
 # Remove-GitHubIssueComment
 
 ## SYNOPSIS
+Deletes a GitHub comment from an Issue in the given repository.
 
 ## SYNTAX
 
@@ -18,7 +19,7 @@ Remove-GitHubIssueComment -Uri <String> -Comment <Int64> [-Force] [-AccessToken 
 ```
 
 ## DESCRIPTION
-Deletes a GitHub comment from an Issue in the given repository
+Deletes a GitHub comment from an Issue in the given repository.
 
 The Git repo for this module can be found here: http://aka.ms/PowerShellForGitHub
 

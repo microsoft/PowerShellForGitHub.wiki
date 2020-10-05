@@ -2,6 +2,7 @@
 # Get-GitHubProject
 
 ## SYNOPSIS
+Get the projects for a given GitHub user, repository or organization.
 
 ## SYNTAX
 

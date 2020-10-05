@@ -2,6 +2,7 @@
 # New-GitHubProjectCard
 
 ## SYNOPSIS
+Creates a new card for a GitHub project.
 
 ## SYNTAX
 

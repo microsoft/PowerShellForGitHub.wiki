@@ -5,13 +5,13 @@ PowerShellForGitHub is a PowerShell module that provides command-line interactio
 
 ## PowerShellForGitHub Cmdlets
 ### [Add-GitHubAssignee](Add-GitHubAssignee)
-
+Adds a list of assignees to a GitHub Issue for the given repository.
 
 ### [Add-GitHubGistStar](Add-GitHubGistStar)
 Star a gist from GitHub.
 
 ### [Add-GitHubIssueLabel](Add-GitHubIssueLabel)
-
+Adds a label to an issue in the given GitHub repository.
 
 ### [Backup-GitHubConfiguration](Backup-GitHubConfiguration)
 Exports the user's current configuration file.
@@ -38,7 +38,7 @@ Enables automated security fixes for a repository on GitHub.
 Enables vulnerability alerts for a repository on GitHub.
 
 ### [Get-GitHubAssignee](Get-GitHubAssignee)
-
+Lists the available assignees for issues in a repository.
 
 ### [Get-GitHubCloneTraffic](Get-GitHubCloneTraffic)
 Get the total number of clones and breakdown per day or week for the last 14 days for the
@@ -57,7 +57,7 @@ Retrieve the contents of a file or directory in a repository on GitHub.
 Gets all the emojis available to use on GitHub.
 
 ### [Get-GitHubEvent](Get-GitHubEvent)
-
+Lists events for an issue, repository, or a single event.
 
 ### [Get-GitHubGist](Get-GitHubGist)
 Retrieves gist information from GitHub.
@@ -72,7 +72,7 @@ Gets the list of available .gitignore templates, or their content, from GitHub.
 Retrieve Issues from GitHub.
 
 ### [Get-GitHubIssueComment](Get-GitHubIssueComment)
-
+Get the Issue comments for a given GitHub repository.
 
 ### [Get-GitHubIssueTimeline](Get-GitHubIssueTimeline)
 Retrieves various events that occur around an issue or pull request on GitHub.
@@ -84,7 +84,7 @@ Retrieve label(s) of a given GitHub repository.
 Gets a license list or license content from GitHub.
 
 ### [Get-GitHubMilestone](Get-GitHubMilestone)
-
+Get the milestones for a given GitHub repository.
 
 ### [Get-GitHubOrganizationMember](Get-GitHubOrganizationMember)
 Retrieve list of members within an organization.
@@ -93,13 +93,13 @@ Retrieve list of members within an organization.
 Get the top 10 popular contents over the last 14 days for a given GitHub repository.
 
 ### [Get-GitHubProject](Get-GitHubProject)
-
+Get the projects for a given GitHub user, repository or organization.
 
 ### [Get-GitHubProjectCard](Get-GitHubProjectCard)
-
+Get the cards for a given GitHub Project Column.
 
 ### [Get-GitHubProjectColumn](Get-GitHubProjectColumn)
-
+Get the columns for a given GitHub Project.
 
 ### [Get-GitHubPullRequest](Get-GitHubPullRequest)
 Retrieve the pull requests in the specified repository.
@@ -187,10 +187,10 @@ Combines the provided repository elements into a repository URL.
 Lock an Issue or Pull Request conversation on GitHub.
 
 ### [Move-GitHubProjectCard](Move-GitHubProjectCard)
-
+Move a GitHub Project Card.
 
 ### [Move-GitHubProjectColumn](Move-GitHubProjectColumn)
-
+Move a GitHub Project Column.
 
 ### [Move-GitHubRepositoryOwnership](Move-GitHubRepositoryOwnership)
 Changes the ownership of a repository on GitHub.
@@ -205,22 +205,22 @@ Creates a new comment on the specified gist from GitHub.
 Create a new Issue on GitHub.
 
 ### [New-GitHubIssueComment](New-GitHubIssueComment)
-
+Creates a new GitHub comment for an issue for the given repository.
 
 ### [New-GitHubLabel](New-GitHubLabel)
 Create a new label on a given GitHub repository.
 
 ### [New-GitHubMilestone](New-GitHubMilestone)
-
+Creates a new GitHub milestone for the given repository.
 
 ### [New-GitHubProject](New-GitHubProject)
-
+Creates a new GitHub project for the given repository.
 
 ### [New-GitHubProjectCard](New-GitHubProjectCard)
-
+Creates a new card for a GitHub project.
 
 ### [New-GitHubProjectColumn](New-GitHubProjectColumn)
-
+Creates a new column for a GitHub project.
 
 ### [New-GitHubPullRequest](New-GitHubPullRequest)
 Create a new pull request in the specified repository.
@@ -250,7 +250,7 @@ Creates a new repository on GitHub from a template repository.
 Creates a team within an organization on GitHub.
 
 ### [Remove-GitHubAssignee](Remove-GitHubAssignee)
-
+Removes an assignee from a GitHub issue.
 
 ### [Remove-GitHubGist](Remove-GitHubGist)
 Removes/deletes a gist from GitHub.
@@ -265,25 +265,25 @@ Removes one or more files from an existing gist on GitHub.
 Unstar a gist from GitHub.
 
 ### [Remove-GitHubIssueComment](Remove-GitHubIssueComment)
-
+Deletes a GitHub comment from an Issue in the given repository.
 
 ### [Remove-GitHubIssueLabel](Remove-GitHubIssueLabel)
-
+Deletes a label from an issue in the given GitHub repository.
 
 ### [Remove-GitHubLabel](Remove-GitHubLabel)
 Deletes a label from a given GitHub repository.
 
 ### [Remove-GitHubMilestone](Remove-GitHubMilestone)
-
+Deletes a GitHub milestone for the given repository.
 
 ### [Remove-GitHubProject](Remove-GitHubProject)
-
+Removes the projects for a given GitHub repository.
 
 ### [Remove-GitHubProjectCard](Remove-GitHubProjectCard)
-
+Removes a project card.
 
 ### [Remove-GitHubProjectColumn](Remove-GitHubProjectColumn)
-
+Removes the column for a project.
 
 ### [Remove-GitHubReaction](Remove-GitHubReaction)
 Removes a reaction on a given GitHub Issue or Pull Request.
@@ -350,28 +350,28 @@ Changes the starred state of a gist on GitHub for the current authenticated user
 Updates an Issue on GitHub.
 
 ### [Set-GitHubIssueComment](Set-GitHubIssueComment)
-
+Modifies an existing comment in an issue for the given repository.
 
 ### [Set-GitHubIssueLabel](Set-GitHubIssueLabel)
-
+Replaces labels on an issue in the given GitHub repository.
 
 ### [Set-GitHubLabel](Set-GitHubLabel)
 Updates an existing label on a given GitHub repository.
 
 ### [Set-GitHubMilestone](Set-GitHubMilestone)
-
+Update an existing milestone for the given repository.
 
 ### [Set-GitHubProfile](Set-GitHubProfile)
 Updates profile information for the current authenticated user on GitHub.
 
 ### [Set-GitHubProject](Set-GitHubProject)
-
+Modify a GitHub Project.
 
 ### [Set-GitHubProjectCard](Set-GitHubProjectCard)
-
+Modify a GitHub Project Card.
 
 ### [Set-GitHubProjectColumn](Set-GitHubProjectColumn)
-
+Modify a GitHub Project Column.
 
 ### [Set-GitHubReaction](Set-GitHubReaction)
 Sets a reaction of a given GitHub Issue or Pull Request.
@@ -395,7 +395,7 @@ Updates a team within an organization on GitHub.
 Extracts the relevant elements of a GitHub repository Uri and returns the requested element.
 
 ### [Test-GitHubAssignee](Test-GitHubAssignee)
-
+Checks if a user has permission to be assigned to an issue in this repository.
 
 ### [Test-GitHubAuthenticationConfigured](Test-GitHubAuthenticationConfigured)
 Indicates if a GitHub API Token has been configured for this module via Set-GitHubAuthentication.

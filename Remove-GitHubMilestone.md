@@ -2,6 +2,7 @@
 # Remove-GitHubMilestone
 
 ## SYNOPSIS
+Deletes a GitHub milestone for the given repository.
 
 ## SYNTAX
 
@@ -18,7 +19,7 @@ Remove-GitHubMilestone -Uri <String> -Milestone <Int64> [-Force] [-AccessToken <
 ```
 
 ## DESCRIPTION
-Deletes a GitHub milestone for the given repository
+Deletes a GitHub milestone for the given repository.
 
 The Git repo for this module can be found here: http://aka.ms/PowerShellForGitHub
 

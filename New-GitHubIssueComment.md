@@ -2,6 +2,7 @@
 # New-GitHubIssueComment
 
 ## SYNOPSIS
+Creates a new GitHub comment for an issue for the given repository.
 
 ## SYNTAX
 
@@ -18,7 +19,7 @@ New-GitHubIssueComment -Uri <String> -Issue <Int64> -Body <String> [-MediaType <
 ```
 
 ## DESCRIPTION
-Creates a new GitHub comment for an issue for the given repository
+Creates a new GitHub comment for an issue for the given repository.
 
 The Git repo for this module can be found here: http://aka.ms/PowerShellForGitHub
 

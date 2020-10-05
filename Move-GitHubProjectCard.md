@@ -2,6 +2,7 @@
 # Move-GitHubProjectCard
 
 ## SYNOPSIS
+Move a GitHub Project Card.
 
 ## SYNTAX
 

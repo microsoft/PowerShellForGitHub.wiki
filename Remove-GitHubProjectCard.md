@@ -2,6 +2,7 @@
 # Remove-GitHubProjectCard
 
 ## SYNOPSIS
+Removes a project card.
 
 ## SYNTAX
 

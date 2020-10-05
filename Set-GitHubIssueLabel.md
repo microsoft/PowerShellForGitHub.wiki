@@ -2,6 +2,7 @@
 # Set-GitHubIssueLabel
 
 ## SYNOPSIS
+Replaces labels on an issue in the given GitHub repository.
 
 ## SYNTAX
 

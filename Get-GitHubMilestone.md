@@ -2,6 +2,7 @@
 # Get-GitHubMilestone
 
 ## SYNOPSIS
+Get the milestones for a given GitHub repository.
 
 ## SYNTAX
 

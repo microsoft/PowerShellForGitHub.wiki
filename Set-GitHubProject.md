@@ -2,6 +2,7 @@
 # Set-GitHubProject
 
 ## SYNOPSIS
+Modify a GitHub Project.
 
 ## SYNTAX
 

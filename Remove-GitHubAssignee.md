@@ -2,6 +2,7 @@
 # Remove-GitHubAssignee
 
 ## SYNOPSIS
+Removes an assignee from a GitHub issue.
 
 ## SYNTAX
 

@@ -2,6 +2,7 @@
 # Move-GitHubProjectColumn
 
 ## SYNOPSIS
+Move a GitHub Project Column.
 
 ## SYNTAX
 

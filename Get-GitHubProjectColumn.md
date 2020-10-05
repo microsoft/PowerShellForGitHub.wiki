@@ -2,6 +2,7 @@
 # Get-GitHubProjectColumn
 
 ## SYNOPSIS
+Get the columns for a given GitHub Project.
 
 ## SYNTAX
 

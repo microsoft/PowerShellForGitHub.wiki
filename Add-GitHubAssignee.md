@@ -2,6 +2,7 @@
 # Add-GitHubAssignee
 
 ## SYNOPSIS
+Adds a list of assignees to a GitHub Issue for the given repository.
 
 ## SYNTAX
 

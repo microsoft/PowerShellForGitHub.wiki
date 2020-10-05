@@ -2,6 +2,7 @@
 # Set-GitHubMilestone
 
 ## SYNOPSIS
+Update an existing milestone for the given repository.
 
 ## SYNTAX
 
@@ -19,7 +20,7 @@ Set-GitHubMilestone -Uri <String> -Milestone <Int64> -Title <String> [-State <St
 ```
 
 ## DESCRIPTION
-Update an existing milestone for the given repository
+Update an existing milestone for the given repository.
 
 The Git repo for this module can be found here: http://aka.ms/PowerShellForGitHub
 

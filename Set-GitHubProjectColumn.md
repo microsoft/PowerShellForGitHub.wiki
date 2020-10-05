@@ -2,6 +2,7 @@
 # Set-GitHubProjectColumn
 
 ## SYNOPSIS
+Modify a GitHub Project Column.
 
 ## SYNTAX
 

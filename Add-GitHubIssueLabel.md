@@ -2,6 +2,7 @@
 # Add-GitHubIssueLabel
 
 ## SYNOPSIS
+Adds a label to an issue in the given GitHub repository.
 
 ## SYNTAX
 

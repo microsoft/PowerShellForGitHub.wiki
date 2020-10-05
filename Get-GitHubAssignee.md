@@ -2,6 +2,7 @@
 # Get-GitHubAssignee
 
 ## SYNOPSIS
+Lists the available assignees for issues in a repository.
 
 ## SYNTAX
 

@@ -2,6 +2,7 @@
 # Remove-GitHubProject
 
 ## SYNOPSIS
+Removes the projects for a given GitHub repository.
 
 ## SYNTAX
 

@@ -2,6 +2,7 @@
 # Set-GitHubProjectCard
 
 ## SYNOPSIS
+Modify a GitHub Project Card.
 
 ## SYNTAX
 

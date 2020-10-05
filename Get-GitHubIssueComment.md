@@ -2,6 +2,7 @@
 # Get-GitHubIssueComment
 
 ## SYNOPSIS
+Get the Issue comments for a given GitHub repository.
 
 ## SYNTAX
 

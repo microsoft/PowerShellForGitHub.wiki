@@ -2,6 +2,7 @@
 # New-GitHubProjectColumn
 
 ## SYNOPSIS
+Creates a new column for a GitHub project.
 
 ## SYNTAX
 

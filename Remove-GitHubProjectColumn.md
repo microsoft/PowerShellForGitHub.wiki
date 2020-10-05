@@ -2,6 +2,7 @@
 # Remove-GitHubProjectColumn
 
 ## SYNOPSIS
+Removes the column for a project.
 
 ## SYNTAX
 

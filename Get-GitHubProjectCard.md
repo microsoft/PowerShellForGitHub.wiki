@@ -2,6 +2,7 @@
 # Get-GitHubProjectCard
 
 ## SYNOPSIS
+Get the cards for a given GitHub Project Column.
 
 ## SYNTAX
 

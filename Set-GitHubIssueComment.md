@@ -2,6 +2,7 @@
 # Set-GitHubIssueComment
 
 ## SYNOPSIS
+Modifies an existing comment in an issue for the given repository.
 
 ## SYNTAX
 
@@ -18,7 +19,7 @@ Set-GitHubIssueComment -Uri <String> -Comment <Int64> -Body <String> [-MediaType
 ```
 
 ## DESCRIPTION
-Modifies an existing comment in an issue for the given repository
+Modifies an existing comment in an issue for the given repository.
 
 The Git repo for this module can be found here: http://aka.ms/PowerShellForGitHub
 

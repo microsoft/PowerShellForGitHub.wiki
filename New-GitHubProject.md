@@ -2,6 +2,7 @@
 # New-GitHubProject
 
 ## SYNOPSIS
+Creates a new GitHub project for the given repository.
 
 ## SYNTAX
 
@@ -30,7 +31,7 @@ New-GitHubProject [-UserProject] -ProjectName <String> [-Description <String>] [
 ```
 
 ## DESCRIPTION
-Creates a new GitHub project for the given repository
+Creates a new GitHub project for the given repository.
 
 The Git repo for this module can be found here: http://aka.ms/PowerShellForGitHub
 
