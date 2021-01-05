@@ -123,6 +123,9 @@ Gets a a list of assets for a release, or downloads a single release asset.
 ### [Get-GitHubRepository](Get-GitHubRepository)
 Retrieves information about a repository or list of repositories on GitHub.
 
+### [Get-GitHubRepositoryActionsPermission](Get-GitHubRepositoryActionsPermission)
+Gets GitHub Actions permission for a repository on GitHub.
+
 ### [Get-GitHubRepositoryBranch](Get-GitHubRepositoryBranch)
 Retrieve branches for a given GitHub repository.
 
@@ -143,6 +146,9 @@ Retrieves a list of the programming languages used in a repository on GitHub.
 
 ### [Get-GitHubRepositoryTag](Get-GitHubRepositoryTag)
 Retrieves tags for a repository on GitHub.
+
+### [Get-GitHubRepositoryTeamPermission](Get-GitHubRepositoryTeamPermission)
+Retrieve team permissions for a repository on GitHub.
 
 ### [Get-GitHubRepositoryTopic](Get-GitHubRepositoryTopic)
 Retrieves information about a repository on GitHub.
@@ -303,6 +309,9 @@ Removes a branch from a given GitHub repository.
 ### [Remove-GitHubRepositoryBranchProtectionRule](Remove-GitHubRepositoryBranchProtectionRule)
 Remove branch protection rules from a given GitHub repository.
 
+### [Remove-GitHubRepositoryTeamPermission](Remove-GitHubRepositoryTeamPermission)
+Removes team permission for a repository on GitHub.
+
 ### [Remove-GitHubTeam](Remove-GitHubTeam)
 Removes a team from an organization on GitHub.
 
@@ -384,6 +393,12 @@ Edits an existing asset for a release on GitHub.
 
 ### [Set-GitHubRepository](Set-GitHubRepository)
 Updates the details of an existing repository on GitHub.
+
+### [Set-GitHubRepositoryActionsPermission](Set-GitHubRepositoryActionsPermission)
+Sets GitHub Actions permissions for a repository on GitHub.
+
+### [Set-GitHubRepositoryTeamPermission](Set-GitHubRepositoryTeamPermission)
+Sets team permission for a repository on GitHub.
 
 ### [Set-GitHubRepositoryTopic](Set-GitHubRepositoryTopic)
 Replaces all topics for a repository on GitHub.

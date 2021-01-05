@@ -11,7 +11,8 @@ for the session only, or globally for this user.
 Set-GitHubConfiguration [-ApiHostName <String>] [-ApplicationInsightsKey <String>] [-DefaultOwnerName <String>]
  [-DefaultPassThru <String>] [-DefaultRepositoryName <String>] [-DisableLogging] [-DisablePiiProtection]
  [-DisablePipelineSupport] [-DisableSmarterObjects] [-DisableTelemetry] [-DisableUpdateCheck]
- [-LogPath <String>] [-LogProcessId] [-LogRequestBody] [-LogTimeAsUtc] [-MultiRequestProgressThreshold <Int32>]
+ [-LogPath <String>] [-LogProcessId] [-LogRequestBody] [-LogTimeAsUtc]
+ [-MaximumRetriesWhenResultNotReady <Int32>] [-MultiRequestProgressThreshold <Int32>]
  [-RetryDelaySeconds <Int32>] [-StateChangeDelaySeconds <Int32>] [-SuppressNoTokenWarning]
  [-SuppressTelemetryReminder] [-WebRequestTimeoutSec <Int32>] [-SessionOnly] [-WhatIf] [-Confirm]
  [<CommonParameters>]
@@ -317,6 +318,26 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -MaximumRetriesWhenResultNotReady
+Some API requests may take time for GitHub to gather the results, and in the interim,
+a 202 response is returned. 
+This value indicates the maximum number of times that the
+query will be retried before giving up and failing. 
+The amount of time between each of
+these requests is controlled by the RetryDelaySeconds configuration value.
+
+```yaml
+Type: System.Int32
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: 0
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -MultiRequestProgressThreshold
 Some commands may require sending multiple requests to GitHub. 
 In some situations,
@@ -340,6 +361,8 @@ Accept wildcard characters: False
 
 ### -RetryDelaySeconds
 The number of seconds to wait before retrying a command again after receiving a 202 response.
+The number of times that a retry will occur is controlled by the
+MaximumRetriesWhenResultNotReady configuration value.
 
 ```yaml
 Type: System.Int32
