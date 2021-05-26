@@ -9,8 +9,8 @@ which support the 'top' and 'max' parameters.
 
 ```
 Invoke-GHRestMethodMultipleResult [-UriFragment] <String> [-Description] <String> [[-AcceptHeader] <String>]
- [[-AccessToken] <String>] [[-TelemetryEventName] <String>] [[-TelemetryProperties] <Hashtable>]
- [[-TelemetryExceptionBucket] <String>] [-SinglePage] [<CommonParameters>]
+ [[-AdditionalHeader] <Hashtable>] [[-AccessToken] <String>] [[-TelemetryEventName] <String>]
+ [[-TelemetryProperties] <Hashtable>] [[-TelemetryExceptionBucket] <String>] [-SinglePage] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -59,8 +59,24 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 4
+Position: 5
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -AdditionalHeader
+Allows the caller to specify any number of additional headers that should be added to
+all of the requests made.
+
+```yaml
+Type: System.Collections.Hashtable
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 4
+Default value: @{}
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -111,7 +127,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 5
+Position: 6
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -133,7 +149,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 7
+Position: 8
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -151,7 +167,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 6
+Position: 7
 Default value: @{}
 Accept pipeline input: False
 Accept wildcard characters: False

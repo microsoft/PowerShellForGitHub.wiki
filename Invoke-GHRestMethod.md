@@ -8,9 +8,9 @@ A wrapper around Invoke-WebRequest that understands the GitHub API.
 
 ```
 Invoke-GHRestMethod [-UriFragment] <String> [-Method] <String> [[-Description] <String>] [[-Body] <String>]
- [[-AcceptHeader] <String>] [[-InFile] <String>] [[-ContentType] <String>] [-ExtendedResult] [-Save]
- [[-AccessToken] <String>] [[-TelemetryEventName] <String>] [[-TelemetryProperties] <Hashtable>]
- [[-TelemetryExceptionBucket] <String>] [<CommonParameters>]
+ [[-AcceptHeader] <String>] [[-InFile] <String>] [[-ContentType] <String>] [[-AdditionalHeader] <Hashtable>]
+ [-ExtendedResult] [-Save] [[-AccessToken] <String>] [[-TelemetryEventName] <String>]
+ [[-TelemetryProperties] <Hashtable>] [[-TelemetryExceptionBucket] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -66,8 +66,24 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 8
+Position: 9
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -AdditionalHeader
+Allows the caller to specify any number of additional headers that should be added to
+the request.
+
+```yaml
+Type: System.Collections.Hashtable
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 8
+Default value: @{}
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -199,7 +215,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 9
+Position: 10
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -221,7 +237,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 11
+Position: 12
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -239,7 +255,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 10
+Position: 11
 Default value: @{}
 Accept pipeline input: False
 Accept wildcard characters: False
